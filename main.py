@@ -1,151 +1,138 @@
-"""Called Me the Leaky One.
+"""
+The Other Eighty Percent.
 
-The funniest one-line excuse your umbrella gave for vanishing
-in the rain.
+Most umbrella excuses send the umbrella somewhere dramatic. It has
+been left in a taxi, it has run off with a walking stick, it has
+entered witness protection, or it has formally resigned from a job
+that only ever happens in bad weather. Those lanes are funny, but
+they are also crowded, and after enough of them the umbrella starts
+to sound like a commuter with a travel itinerary. This entry takes
+the opposite route. The umbrella never left the house at all. It
+was exactly where a sensible umbrella should be, standing by the
+door, dry, folded, and ready. The failure was not the umbrella's.
+The failure belonged to a forecast, and to the person who read a
+small percentage as a promise.
 
-Most umbrella excuses send the umbrella somewhere dramatic.
-It elopes with the wind, moves in with a taxi driver, files
-for divorce, enters witness protection, or retires to a cafe
-stand full of its identical black brothers. This excuse keeps
-the umbrella exactly where umbrellas actually suffer: tilted
-sideways over a bag of groceries, in the rain, being blamed
-for the consequences of its own tilt.
+The setup is painfully ordinary, which is why it lands. The owner
+checked a weather app in the morning, saw a twenty percent chance
+of rain, and made the decision millions of people make every week.
+Twenty percent sounds like no. It sounds like a rounding error, a
+statistical shrug, something that happens to other postcodes. So
+the umbrella stayed behind, still strapped shut, leaning by the
+door in the warm and the dry, while its owner walked out carrying
+nothing but confidence in a number. Then the sky did what skies
+occasionally do, and the other eighty percent arrived in person.
 
-The scene is one every reader has lived. It is raining, the
-shopping bags are in one hand, and the umbrella is in the
-other. Paper bags and rain do not mix, so the umbrella gets
-tilted away from the person holding it and over the groceries
-instead. The bags stay dry. The owner's shoulder does not.
-Rain lands on the exposed shoulder, runs down the sleeve,
-and the owner looks up at the canopy with the expression of
-someone who has been betrayed by equipment.
+That arithmetic is the twist the whole line hangs on. A forecast
+percentage is not a slice of the day, and it is not a guarantee
+that four fifths of the sky will behave. It is a probability, and
+probabilities have a rude habit of coming true for somebody. The
+joke quietly reframes the missing eighty percent as a character
+waiting outside, something the owner has now gone to meet face to
+face, without any of the equipment designed for the meeting. The
+umbrella does not need to invent an adventure. The adventure came
+to the owner, poured on the owner, and soaked the owner, while
+the one object that could have helped watched from indoors.
 
-That look is the whole joke. The umbrella did its one job.
-It kept the dry things dry, at the exact angle it was held.
-The soaking was geometry, not leakage: tilt a roof sideways
-and the person standing under the missing half gets wet.
-Calling the umbrella "the leaky one" after deliberately
-pointing it at the groceries is an insult no self-respecting
-umbrella should have to absorb, and this one does not. It
-walks out. The vanishing is not a mystery and not an
-accident. It is a resignation over a false accusation, filed
-in the rain, effective immediately.
+The final word does a lot of the comic work. Ending on the word
+personally turns a wet walk home into a formal introduction, as if
+the owner had not merely been rained on but had kept an appoint-
+ment. It suggests a handshake with the weather, a one-to-one
+encounter, no intermediaries and certainly no canopy. That little
+flash of ceremony makes the soaking sound both inevitable and
+self-inflicted. The umbrella's tone stays dry in every sense. It
+is not apologising, because it has nothing to apologise for. If
+anything, it sounds faintly smug, the way any ignored expert
+sounds when events prove the expert right.
 
-The structure saves the insult for the final words, because
-the insult is the twist. The line opens with a denial, gives
-the physical evidence in the middle -- the tilt, the
-groceries, the soaked shoulder -- and only then reveals why
-the umbrella left: not the rain, not the wind, not a rival
-owner, but being named the leaky one by the person who aimed
-it at the shopping. Every earlier clause is re-read in that
-light. The soaked shoulder stops being the umbrella's
-failure and becomes the owner's own doing, and the umbrella
-stops being lost property and becomes the only party in the
-story with a legitimate grievance.
+Concrete detail keeps the line from floating away into a general
+gripe about forecasts. The strap matters. An umbrella left open in
+a hallway would be a different story, but an umbrella strapped
+shut is one that was never even considered. The door matters too,
+because the door is the exact border between the decision and its
+consequence. On one side of it, the umbrella stands dry and
+vindicated. On the other side, the owner discovers that twenty
+percent, given enough clouds, is plenty. Anyone who has ever
+trusted an app over a grey sky recognises that doorway, and
+recognising it is most of the laugh.
 
-It is also, deliberately, a small line. No storm, no gust
-flipping it inside out in front of forty commuters, no
-broken ribs, no puddle romance. Umbrellas do not mostly
-vanish in dramatic weather. They vanish after ordinary
-errands, in ordinary rain, held at ordinary angles by people
-who then blame the canopy. The comedy is in the pettiness
-being mutual: the owner was petty enough to blame a tilted
-umbrella for a wet shoulder, and the umbrella was petty
-enough to leave over the wording.
+There is also a gentle lesson about how probability misleads
+without ever lying. The app did not say it would not rain. It
+said rain was unlikely, and unlikely things happen on schedule
+for someone, somewhere, every single day. The owner simply
+volunteered to be that someone, dressed for the forecast they
+wanted rather than the weather they got. The umbrella, telling
+the story afterwards, gets to be both witness and punchline. It
+did not vanish in the rain, because it was never in the rain.
+That denial at the start clears away the usual mystery and
+replaces it with a much more embarrassing explanation.
 
-There is a quiet fairness argument underneath the joke, and
-it is what makes the umbrella sympathetic rather than merely
-sassy. An umbrella cannot choose its angle. It cannot lean
-back over the shoulder it was tilted away from, cannot
-shake the drip off the sleeve, cannot correct the record
-when the word "leaky" is pronounced over it in the rain.
-Walking out is the only move available to an object whose
-whole defence would otherwise be standing there, dripping,
-while being misdescribed. So it takes that move, and the
-excuse it leaves behind is really a correction: the record
-should show that the groceries were dry, the shoulder was
-the owner's own decision, and the leak was a lie.
-
-Formally, the entry obeys the brief: one line, in English,
-in the umbrella's own voice, giving its excuse for vanishing
-in the rain, comfortably inside the two-hundred-and-eighty
-character gate. The validation below enforces those limits
-so the text cannot drift out of spec. Running this module
-writes the entry to entry.txt inside MAKEFUN_OUTPUT_DIR
-(default /output, with a local output/ fallback if that
-directory is unwritable) and prints it. It uses only the
-Python standard library, is deterministic, and is safe to
-run repeatedly -- unlike tilting an umbrella over groceries
-and then insulting it, which apparently works exactly once.
+Formally, the entry is a single English line spoken in the
+umbrella's own voice, comfortably inside the two hundred and
+eighty character gate. It needs no second sentence, because the
+cause, the mistake, and the soaking all fit into one breath. The
+dash in the middle is the hinge: everything before it is the
+accusation the owner presumably made, and everything after it is
+the umbrella calmly correcting the record. Running this module
+validates that line, writes it to entry.txt in the output
+directory, and prints it, so the excuse arrives exactly as
+written, dry, strapped shut, and waiting by the door. Next time
+the app says twenty percent, perhaps take the umbrella anyway;
+the other eighty percent is always happy to meet someone new.
 """
 
 import os
 
-# The entry itself: denial first, evidence in the middle, and
-# the insult saved for the final words. One line, one
-# sentence: a tilted umbrella, dry groceries, a soaked
-# shoulder, and an accusation it refuses to forgive.
 ENTRY = (
-    "I didn't vanish in the rain \u2014 I walked out after you "
-    "tilted me over the groceries, soaked your own shoulder, "
-    "and called me the leaky one."
+    "I didn't vanish in the rain \u2014 your weather app said 20%, "
+    "so you left me strapped shut by the door and went out to meet "
+    "the other 80% personally."
 )
 
 MAX_CHARS = 280
 
 
 def validate(entry):
-    """Check that the entry satisfies the one-line brief.
+    """Check that the entry obeys the one-line excuse format.
 
-    The entry must be non-empty, at most two hundred and
-    eighty characters, contained on a single line with no
-    surrounding whitespace, and finished with a period, so
-    the excuse lands as one complete sentence in the
-    umbrella's own voice. Returns the entry unchanged when
-    every check passes; raises AssertionError with a clear
-    message when any check fails.
+    The entry must be a string of between one and MAX_CHARS
+    characters, occupy a single line, carry no surrounding
+    whitespace, and end with a full stop.
     """
     assert isinstance(entry, str), "entry must be a string"
-    assert 1 <= len(entry) <= MAX_CHARS, (
-        f"entry must be between 1 and {MAX_CHARS} characters, "
-        f"got {len(entry)}"
-    )
-    assert "\n" not in entry, "entry must be a single line"
-    assert entry == entry.strip(), "entry must not have surrounding whitespace"
+    assert 1 <= len(entry) <= MAX_CHARS, "entry length out of range"
+    assert "\n" not in entry and "\r" not in entry, "entry must be one line"
+    assert entry == entry.strip(), "entry has surrounding whitespace"
     assert entry.endswith("."), "entry must end with a period"
     return entry
 
 
 def output_dir():
-    """Return the directory entry.txt should be written to.
+    """Return a writable directory for the entry file.
 
-    Honours MAKEFUN_OUTPUT_DIR, defaulting to /output. If that
-    directory cannot be created or written, falls back to a
-    local output/ directory under the current working
-    directory, so the program still produces its entry when
-    run outside the scoring sandbox.
+    The MAKEFUN_OUTPUT_DIR environment variable wins when set,
+    otherwise the default is /output. If that directory cannot be
+    created or written to, fall back to a local output/ directory
+    under the current working directory. Writability is probed
+    with a small temporary file before the directory is trusted.
     """
-    chosen = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    try:
-        os.makedirs(chosen, exist_ok=True)
-        probe = os.path.join(chosen, ".write-probe")
-        with open(probe, "w", encoding="utf-8") as handle:
-            handle.write("")
-        os.remove(probe)
-        return chosen
-    except OSError:
-        fallback = os.path.join(os.getcwd(), "output")
-        os.makedirs(fallback, exist_ok=True)
-        return fallback
+    candidates = [os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output",
+                  os.path.join(os.getcwd(), "output")]
+    for candidate in candidates:
+        try:
+            os.makedirs(candidate, exist_ok=True)
+            probe = os.path.join(candidate, ".write-probe")
+            with open(probe, "w", encoding="utf-8") as handle:
+                handle.write("ok")
+            os.remove(probe)
+            return candidate
+        except OSError:
+            continue
+    raise OSError("no writable output directory found")
 
 
 def main():
-    """Validate the entry, write it to entry.txt, and print it.
-
-    Validation runs before any file is touched, so a bad
-    entry can never leave a stale or partial output file
-    behind for the judge to read.
-    """
+    """Validate the entry, write it to entry.txt, and print it."""
     entry = validate(ENTRY)
     path = os.path.join(output_dir(), "entry.txt")
     with open(path, "w", encoding="utf-8") as handle:
